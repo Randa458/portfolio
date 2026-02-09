@@ -1,165 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Randa Hamada | AI & Data Engineer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background: #0f172a;
-            color: white;
-            line-height: 1.6;
-        }
-
-        header {
-            text-align: center;
-            padding: 60px 20px;
-            background: linear-gradient(135deg, #2563eb, #7c3aed);
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 42px;
-        }
-
-        header p {
-            margin-top: 10px;
-            font-size: 18px;
-            opacity: 0.9;
-        }
-
-        section {
-            padding: 50px 10%;
-        }
-
-        h2 {
-            color: #60a5fa;
-            margin-bottom: 20px;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 20px;
-            border-radius: 12px;
-            margin-bottom: 20px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            background: #334155;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            opacity: 0.7;
-        }
-
-        a {
-            color: #93c5fd;
-            text-decoration: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Randa Hamada Portfolio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; background: #f4f4f4; }
+    header { background: #0072CE; color: white; padding: 30px 20px; text-align: center; }
+    h1, h2 { margin: 0; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    .project, .certificate, .paper { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    .project h3, .certificate h3, .paper h3 { color: #0072CE; margin-bottom: 10px; }
+    a { color: #0072CE; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
 </head>
-
 <body>
 
 <header>
-    <h1>Randa Hamada El Nagar</h1>
-    <p>AI Engineer | Data Analyst | Machine Learning & NLP</p>
+  <h1>Randa Hamada El Nagar</h1>
+  <p>Data Scientist | AI & Machine Learning | Python Developer</p>
 </header>
 
-<section>
-    <h2>👩‍💻 About Me</h2>
-    <p>
-        AI and Data enthusiast with strong experience in machine learning,
-        NLP, and building intelligent systems. I specialize in data
-        preprocessing, model development, and transforming research ideas
-        into practical applications.
-    </p>
+<section id="certificates">
+  <h2>🎓 Certificates</h2>
+
+  <div class="certificate">
+    <h3>NVIDIA Academy</h3>
+    <p><strong>Certificate of Completion</strong></p>
+    <p>Awarded to: <strong>Randa Hamada El Nagar</strong></p>
+    <p>Course: AI for All: From Basics to GenAI Practice</p>
+    <p>Issued: February 2026</p>
+    <p>Raj Rajagopalan, Vice President, NVIDIA</p>
+  </div>
+
+  <div class="certificate">
+    <h3>Huawei ICT Academy</h3>
+    <p><strong>Certificate of Completion</strong></p>
+    <p>Awarded to: <strong>Randa Hamada El Nagar</strong></p>
+    <p>Course: HCIA-AI V4.0</p>
+    <p>Issue Date: 2026-01-27</p>
+    <p>Certificate Code: ICT20260127008886</p>
+    <p>Note: This certificate verifies course completion and does not represent passing the Huawei Certification exam.</p>
+  </div>
 </section>
 
-<section>
-    <h2>🚀 Recent Projects</h2>
+<section id="projects">
+  <h2>💼 Projects</h2>
 
-    <div class="card">
-        <h3>Smart Scholar – AI Hadith Chatbot</h3>
-        <p>
-            Graduation project using RAG & LLMs with Transformers and AraBERT.
-            Implemented Maximal Marginal Relevance (MMR) for better context retrieval.
-            Achieved high semantic accuracy with BERTScore F1 = 0.904 and
-            Cosine Similarity = 0.929.
-        </p>
-    </div>
+  <div class="project">
+    <h3>The Smart Scholar AI Chatbot</h3>
+    <p>Graduation project using RAG & LLMs with Transformers and AraBERT for Hadith access.</p>
+    <ul>
+      <li>Implemented document retrieval with Maximal Marginal Relevance (MMR)</li>
+      <li>Generated semantically accurate answers (BERTScore F1: 0.904, Cosine Similarity: 0.929)</li>
+      <li>Ensured high retrieval quality (95.67% valid matches)</li>
+    </ul>
+  </div>
 
-    <div class="card">
-        <h3>MOBPITL – Diabetic Retinopathy Detection</h3>
-        <p>
-            Hybrid deep learning model combining PiT Transformer with MobileNet-V2.
-            Trained on APTOS 2019 dataset with CLAHE preprocessing.
-            Achieved 99.43% accuracy, 99.6% precision, and 98.4% recall.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3>Data Preprocessing & Analytics Pipeline</h3>
-        <p>
-            Built a modular pipeline for cleaning, validating, transforming,
-            and visualizing real-world datasets with automated reports and dashboards.
-        </p>
-    </div>
-
+  <div class="project">
+    <h3>MOBPITL: Diabetic Retinopathy Detection</h3>
+    <p>Hybrid model combining PiT Transformer + MobileNet-V2 for local and global retinal feature extraction.</p>
+    <ul>
+      <li>Optimized with LAMB, trained on APTOS 2019 dataset (3,662 images, 5 classes)</li>
+      <li>Preprocessing with CLAHE for contrast enhancement</li>
+      <li>Performance: 99.43% accuracy, 99.6% precision, 98.4% recall</li>
+    </ul>
+  </div>
 </section>
 
-<section>
-    <h2>🎓 Courses & Certifications</h2>
-    <div class="card">
-        Excel Spreadsheets — Edraak | Dec 2025
-    </div>
-    <div class="card">
-        Python Programming Basics — ITI / Mahara-Tech | Aug 2025
-    </div>
-    <div class="card">
-        Transformers in Computer Vision — ITI / Mahara-Tech | Nov 2024
-    </div>
-    <div class="card">
-        Introduction to Artificial Intelligence — Edraak | Aug 2024
-    </div>
+<section id="publications">
+  <h2>📄 Publications</h2>
+
+  <div class="paper">
+    <h3>MOBPITL: Enhancing Diabetic Retinopathy Detection via PiT-MobileNetV2 Fusion and Lamb Optimization</h3>
+    <p>Authors: Youssef Khalaf, <strong>Randa Hamada El Nagar</strong>, Samar Elbedwehy</p>
+    <p>Journal: Next-Gen Healthcare, Springer Nature, pp 313–332, First Online: 21 January 2026</p>
+    <p>Abstract: Diabetic retinopathy (DR) is a significant eye condition that can lead to vision loss and blindness. This study optimizes PiT-MobileNetV2 hybrid models with Adam and LAMB optimizers to detect DR accurately (Accuracy: 99.43%, Precision: 99.6%, Recall: 98.4%).</p>
+    <p>Read online: <a href="https://link.springer.com/chapter/10.1007/978-3-032-07267-2_12" target="_blank">Springer Link</a></p>
+  </div>
 </section>
 
-<section>
-    <h2>🧠 Skills</h2>
-    <div class="card">
-        Python, Pandas, NumPy, TensorFlow, PyTorch, Transformers,
-        Git & GitHub, Data Pipelines, Visualization, Research Thinking
-    </div>
+<section id="skills">
+  <h2>🛠️ Skills</h2>
+  <ul>
+    <li>Python & Data Pipelines</li>
+    <li>TensorFlow & PyTorch</li>
+    <li>Transformers & Attention Mechanisms</li>
+    <li>Data Visualization (Plotly, Dash)</li>
+    <li>Git & GitHub</li>
+    <li>Attention to Details & Teamwork</li>
+  </ul>
 </section>
 
-<section>
-    <h2>🌍 Languages</h2>
-    <div class="card">
-        Arabic – Native <br>
-        English – B2
-    </div>
+<section id="languages">
+  <h2>🌐 Languages</h2>
+  <ul>
+    <li>Arabic – Native</li>
+    <li>English – B2</li>
+  </ul>
 </section>
-
-<section>
-    <h2>📫 Contact</h2>
-    <p>
-        GitHub:
-        <a href="https://github.com/username" target="_blank">
-            https://github.com/Randa458
-        </a>
-    </p>
-</section>
-
-<footer>
-    © 2026 Randa Hamada El Nagar
-</footer>
 
 </body>
 </html>
